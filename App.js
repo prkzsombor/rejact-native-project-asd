@@ -45,10 +45,11 @@ export default function App() {
           <Text>Bejegyzések száma: {bejegyzes1.length}</Text>
           <Text>Kedvencek száma: {kedvencek}</Text>
           {bejegyzes1.map((bejegyzes) => (
-            <View key={bejegyzes.id}>
+            <View key={bejegyzes.id} style={[styles.card, bejegyzes.kedvenc && styles.kedvencek]}>
               <Bejegyzes key={bejegyzes.id} cim={bejegyzes.cim} hely={bejegyzes.hely} leiras={bejegyzes.leiras} />
-              <Text>{bejegyzes.kedvenc ? 'Kedvenc' : 'Nem kedvenc'}</Text>
               <Button title="Kedvenc státuszt váltása" onPress={() => kedvencValt(bejegyzes.id)} />
+              <Text>{bejegyzes.kedvenc ? 'Kedvenc' : 'Nem kedvenc'}</Text>
+              
             </View>
           ))}
 
@@ -80,4 +81,23 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
+
+  card: {
+    padding: 5,
+    margin: 5,
+    borderRadius: 10,
+    borderStyle: 'solid',
+    borderWidth: 1,
+    borderColor: 'green'
+  },
+
+  address: {
+    fontWeight: 'bold',
+    fontSize: 16
+  },
+
+  kedvencek: {
+    borderColor: 'orange',
+    borderWidth: 3
+  }
 });
