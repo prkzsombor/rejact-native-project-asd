@@ -3,11 +3,12 @@ import { View, Text, StyleSheet } from 'react-native';
 export default function Bejegyzes({ cim, hely, leiras }) {
   return (
     <View>
-      <Text style={styles.address}>Cím: {cim}
-        {"\n"}
+      <Text style={styles.address}>
+        Cím: {cim}
+        {'\n'}
         <Text style={styles.location}>Helyszín: {hely}</Text>
       </Text>
-      
+
       {leiras ? <Text numberOfLines={2}>{leiras}</Text> : null}
     </View>
   );
@@ -20,15 +21,20 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     borderStyle: 'solid',
     borderWidth: 1,
-    borderColor: 'green'
+    borderColor: 'green',
   },
 
   address: {
     fontWeight: 'bold',
-    fontSize: 16
+    fontSize: 16,
+    flex: 1,
   },
 
   location: {
-    color: 'grey'
-  }
-})
+    color: 'grey',
+  },
+
+  layout: {
+    flexDirection: 'row',
+  },
+});
