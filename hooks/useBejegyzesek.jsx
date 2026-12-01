@@ -13,9 +13,17 @@ export default function useBejyegyzesek() {
           hely: 'asd',
           leiras: 'asdfasdsd',
           kedvenc: false,
+          url: 'https://img.hasznaltautocdn.com/640x480/19384466/176548.jpg',
         },
         { id: 2, cim: 'sdvvsdv', hely: 'asdf', kedvenc: true },
-        { id: 3, cim: 'cycysc', hely: 'asdfg', leiras: 'asdasdasdasdasd', kedvenc: false },
+        {
+          id: 3,
+          cim: 'cycysc',
+          hely: 'asdfg',
+          leiras: 'asdasdasdasdasd',
+          kedvenc: false,
+          url: 'https://www.automoli.com/common/vehicles/_assets/img/gallery/f21/peugeot-307-facelift-2005.webp',
+        },
       ];
 
       setBejegyzes(places);

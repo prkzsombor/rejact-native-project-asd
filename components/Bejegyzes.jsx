@@ -1,8 +1,9 @@
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, Image } from 'react-native';
 
-export default function Bejegyzes({ cim, hely, leiras }) {
+export default function Bejegyzes({ cim, hely, leiras, url }) {
   return (
     <View>
+      {url ? <Image source={{ uri: url }} style={styles.kep} /> : null}
       <Text style={styles.address}>
         Cím: {cim}
         {'\n'}
@@ -36,5 +37,11 @@ const styles = StyleSheet.create({
 
   layout: {
     flexDirection: 'row',
+  },
+
+  kep: {
+    width: 100,
+    height: 160,
+    resizeMode: 'cover',
   },
 });
