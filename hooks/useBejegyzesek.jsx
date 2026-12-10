@@ -33,7 +33,7 @@ export default function useBejyegyzesek() {
 
   const ujBejegyzes = (cim1, hely1, leiras1) => {
     const newItem = {
-      id: Date.now(),
+      id: Date.now().toLocaleString(),
       cim: cim1,
       hely: hely1,
       leiras: leiras1,

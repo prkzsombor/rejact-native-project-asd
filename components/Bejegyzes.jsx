@@ -1,4 +1,5 @@
 import { View, Text, StyleSheet, Image } from 'react-native';
+import Gomb from './Gomb';
 
 export default function Bejegyzes({ cim, hely, leiras, url }) {
   return (
